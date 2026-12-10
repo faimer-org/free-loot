@@ -1,5 +1,6 @@
 // Heures de Paris auxquelles la mise à jour des offres doit être lancée.
-export const PARIS_HOURS = [7, 17];
+// 21 h : couvre l'ouverture des Free Weekends Steam (jeudi 19 h à Paris), vue sinon le lendemain matin.
+export const PARIS_HOURS = [7, 17, 21];
 
 const parisHour = new Intl.DateTimeFormat('en-GB', {
   timeZone: 'Europe/Paris',
