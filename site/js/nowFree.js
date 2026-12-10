@@ -10,7 +10,7 @@ import { isNowFreeOffer, markTabs } from './tabs.js';
 
 const dayYearFormat = new Intl.DateTimeFormat('fr-FR', { timeZone: TIME_ZONE, day: 'numeric', month: 'short', year: 'numeric' });
 
-/** Date de détection, proche du passage à la gratuité (relevé deux fois par jour). @param {Offer} offer */
+/** Date de détection, proche du passage à la gratuité (relevé trois fois par jour). @param {Offer} offer */
 const detectedOn = (offer) => offer.firstSeen;
 
 initCatalog({

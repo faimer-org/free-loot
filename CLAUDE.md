@@ -21,7 +21,7 @@ Les règles communes de l'organisation sont dans le `CLAUDE.md` de l'espace `fai
 - Seul `site/` est publié sur Pages.
 - Tester la classification sur des réponses réelles enregistrées dans `tests/fixtures/` (dater le nom du fichier).
 - Signaler toute hypothèse non vérifiée sur les API dans la section « Points non vérifiés » ci-dessous.
-- L'Action commite sur `main` deux fois par jour : toujours partir d'un `main` à jour.
+- L'Action commite sur `main` trois fois par jour : toujours partir d'un `main` à jour.
 - Le README reste non technique : ce que fait le site, pour qui le visite.
 
 ## Offres suivies
@@ -38,7 +38,7 @@ Exclus : free-to-play permanents, démos, remises qui ne descendent pas à 0.
 ## Fonctionnement
 
 ```
-Worker Cloudflare cron/ (7 h 45 et 17 h 45, heure de Paris)
+Worker Cloudflare cron/ (7 h 45, 17 h 45 et 21 h, heure de Paris)
   └─ workflow_dispatch → GitHub Action (update.yml)
   └─ collector/main.ts
        ├─ Epic   freeGamesPromotions          → promotions gratuites en cours et à venir
@@ -88,7 +88,8 @@ La clé n'existe que dans l'environnement de l'étape de collecte : elle n'est �
 
 Les exécutions planifiées de GitHub partaient avec 4 à 10 h de retard (relevé du 14 au 16 novembre 2026). Un Worker Cloudflare (`cron/`, compte gratuit) lance le workflow à l'heure via l'API `workflow_dispatch` (premiers déclenchements à l'heure le 17 novembre 2026). Le `schedule` de `update.yml` a ensuite été retiré : **le Worker est le seul déclencheur planifié**. S'il tombe en panne, plus aucune collecte automatique ; en attendant, lancer le workflow à la main (`gh workflow run update.yml --repo faimer-org/free-loot`, ou *Actions → Run workflow*).
 
-- Cron Trigger en UTC (`45 5,6,15,16 * * *`) : `cron/schedule.ts` ne garde que l'exécution qui tombe à 7 h 45 ou 17 h 45 à Paris, été comme hiver (testé dans `tests/cron.test.ts`).
+- Cron Triggers en UTC (`45 5,6,15,16 * * *` et `0 19,20 * * *`) : `cron/schedule.ts` ne garde que l'exécution qui tombe à 7 h 45, 17 h 45 ou 21 h à Paris, été comme hiver (testé dans `tests/cron.test.ts`).
+- Le passage de 21 h vise les Free Weekends Steam, qui ouvrent le jeudi (parfois le vendredi) à 18 h UTC en hiver, soit 19 h à Paris (10 constatés du 12 novembre au 8 décembre 2026) : avec les seuls passages de 7 h 45 et 17 h 45, ils n'étaient repérés que 12 à 36 h après leur ouverture.
 - Pas d'adresse publique (`workers_dev = false`) : le Worker ne fait rien d'autre que répondre à son déclencheur.
 - Un refus de GitHub lève une exception : l'exécution apparaît en échec dans *Workers → free-loot-cron → Logs*.
 - Modifier `cron/` ne relance pas le workflow (`paths-ignore`).

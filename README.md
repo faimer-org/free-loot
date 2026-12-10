@@ -2,7 +2,7 @@
 
 **https://faimer-org.github.io/free-loot/**
 
-Les jeux et DLC offerts en ce moment sur Steam et l'Epic Games Store, réunis sur une seule page. Mise à jour deux fois par jour, vers 8 h et 18 h.
+Les jeux et DLC offerts en ce moment sur Steam et l'Epic Games Store, réunis sur une seule page. Mise à jour trois fois par jour, vers 8 h, 18 h et 21 h.
 
 - **Free to Keep** : des jeux payants offerts pendant quelques jours, à récupérer pour les garder à vie.
 - **Free Weekend** : des jeux jouables gratuitement le temps d'un événement.
