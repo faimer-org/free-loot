@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T20:00:48.882Z",
+  "generatedAt": "2026-12-18T06:45:33.903Z",
   "historyYears": [
     2026
   ],
@@ -206,7 +206,7 @@
         "video": null
       },
       "firstSeen": "2026-12-17T16:45:32.643Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "epic-d5241c76f178492ea1540fce45616757-b5d4165634b946f2a40e5162a7b6288f-free_to_keep-2026-12-17",
@@ -235,7 +235,7 @@
         "video": null
       },
       "firstSeen": "2026-12-10T16:45:29.357Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "epic-df37f065c3f14eadbf011177396e2966-d37f3694e7a04edb8347f3cb6320f9d3-free_to_keep-2026-11-19",
@@ -303,7 +303,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/1007050/202703/f313378d231957ebf07b981660b6b795fa5bf960/1751175367/microtrailer.mp4"
       },
       "firstSeen": "2026-12-14T16:45:27.642Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-1028900-now_free-2026-12-09",
@@ -335,7 +335,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/1028900/208578/3a6051d8004cf55c2cc796e798695f46e81750c3/1751178544/microtrailer.mp4"
       },
       "firstSeen": "2026-12-09T06:45:29.699Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-1100320-now_free-2026-12-17",
@@ -370,7 +370,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/1100320/634084/a059879e56213636da2759a59234980cde26a633/1751188604/microtrailer.mp4"
       },
       "firstSeen": "2026-12-17T16:45:32.643Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-1101270-now_free-2026-11-25",
@@ -405,7 +405,7 @@
         "video": null
       },
       "firstSeen": "2026-11-25T16:45:32.916Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-1127411-now_free-2026-11-25",
@@ -438,7 +438,7 @@
         "video": null
       },
       "firstSeen": "2026-11-25T16:45:32.916Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-1127412-now_free-2026-11-25",
@@ -475,7 +475,7 @@
         "video": null
       },
       "firstSeen": "2026-11-25T16:45:32.916Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-1158310-free_weekend-2026-11-19",
@@ -549,7 +549,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/1166130/1379394949/9e0c08337af59b5fdde1a30a549f1913fa4b998a/1795069257/microtrailer.mp4"
       },
       "firstSeen": "2026-11-20T16:45:28.412Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-1200300-now_free-2026-11-20",
@@ -583,7 +583,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/1200300/266725/6cd171b1551c2bd48c5ee0a9287677d3d9c568b0/1751203093/microtrailer.mp4"
       },
       "firstSeen": "2026-11-20T16:45:28.412Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-1208770-now_free-2026-11-30",
@@ -618,7 +618,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/1208770/295168/0bc2f0a9aa0388d8506ced40593bfc3cac8a5757/1751204339/microtrailer.mp4"
       },
       "firstSeen": "2026-11-30T16:45:29.967Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-1215740-now_free-2026-11-25",
@@ -653,7 +653,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/1215740/362571/eb185d1084cd6f339a6719cfcbc891397397c9b1/1751205317/microtrailer.mp4"
       },
       "firstSeen": "2026-11-25T16:45:32.916Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-1215950-now_free-2026-11-25",
@@ -688,7 +688,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/1215950/592410/2b946e5e0eb5b694634609e89966996cb4156b36/1751205357/microtrailer.mp4"
       },
       "firstSeen": "2026-11-25T16:45:32.916Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-1221800-now_free-2026-11-25",
@@ -723,7 +723,7 @@
         "video": null
       },
       "firstSeen": "2026-11-25T16:45:32.916Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-1246730-now_free-2026-11-25",
@@ -756,7 +756,7 @@
         "video": null
       },
       "firstSeen": "2026-11-25T16:45:32.916Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-1246750-now_free-2026-11-25",
@@ -792,7 +792,7 @@
         "video": null
       },
       "firstSeen": "2026-11-25T16:45:32.916Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-1268750-free_weekend-2026-12-03",
@@ -866,7 +866,7 @@
         "video": null
       },
       "firstSeen": "2026-11-25T16:45:32.916Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-1458590-now_free-2026-11-25",
@@ -901,7 +901,7 @@
         "video": null
       },
       "firstSeen": "2026-11-25T16:45:32.916Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-1466460-now_free-2026-11-25",
@@ -937,7 +937,7 @@
         "video": null
       },
       "firstSeen": "2026-11-25T16:45:32.916Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-1466470-now_free-2026-11-25",
@@ -972,7 +972,7 @@
         "video": null
       },
       "firstSeen": "2026-11-25T16:45:32.916Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-1501470-now_free-2026-11-19",
@@ -1007,7 +1007,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/1501470/370004/6fb40dded70d1e480fcaf105330ca51454f8c46a/1750995964/microtrailer.mp4"
       },
       "firstSeen": "2026-11-19T03:31:52.387Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-1525040-now_free-2026-11-20",
@@ -1040,7 +1040,7 @@
         "video": null
       },
       "firstSeen": "2026-11-20T16:45:28.412Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-1537830-now_free-2026-12-09",
@@ -1075,7 +1075,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/1537830/552479/b79fce325d32531ee40ac78bb0f044f546c30bad/1750698678/microtrailer.mp4"
       },
       "firstSeen": "2026-12-09T06:45:29.699Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-1571190-now_free-2026-11-18",
@@ -1110,7 +1110,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/1571190/364377/2bf229be76d65cbd4c83b07730b4fca2e50b9660/1750702477/microtrailer.mp4"
       },
       "firstSeen": "2026-11-18T06:46:09.968Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-1573860-now_free-2026-12-08",
@@ -1145,7 +1145,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/1573860/291476027/2e529a03dbf9ff73a03b26ca1c5377692d9f9855/1796742057/microtrailer.mp4"
       },
       "firstSeen": "2026-12-08T16:45:28.141Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-1623730-free_weekend-2026-12-10",
@@ -1219,7 +1219,7 @@
         "video": null
       },
       "firstSeen": "2026-11-25T16:45:32.916Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-1673320-now_free-2026-12-02",
@@ -1254,7 +1254,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/1673320/188390813/c709ebed4864f99dccebbe8ca041bdca846a9962/1782706549/microtrailer.mp4"
       },
       "firstSeen": "2026-12-02T16:45:32.807Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-1680700-now_free-2026-12-15",
@@ -1289,7 +1289,7 @@
         "video": null
       },
       "firstSeen": "2026-12-15T06:45:30.012Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-1721110-free_weekend-2026-12-10",
@@ -1360,7 +1360,7 @@
         "video": null
       },
       "firstSeen": "2026-11-25T16:45:32.916Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-1755631-now_free-2026-11-25",
@@ -1392,7 +1392,7 @@
         "video": null
       },
       "firstSeen": "2026-11-25T16:45:32.916Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-1781270-now_free-2026-12-10",
@@ -1427,7 +1427,7 @@
         "video": null
       },
       "firstSeen": "2026-12-10T23:57:09.871Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-1788560-now_free-2026-11-21",
@@ -1462,7 +1462,7 @@
         "video": null
       },
       "firstSeen": "2026-11-21T16:45:33.510Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-2078450-free_weekend-2026-12-04",
@@ -1536,7 +1536,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/2121440/398944999/e20a1d68cdd4a9d9f820471279f764d8c9b30e84/1797414464/microtrailer.mp4"
       },
       "firstSeen": "2026-12-14T20:00:37.799Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-2152300-now_free-2026-12-14",
@@ -1571,7 +1571,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/2152300/496981/a7d809f84941e8e3ffc7522e77bc6b43a911e4be/1751082664/microtrailer.mp4"
       },
       "firstSeen": "2026-12-14T16:45:27.642Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-2171990-now_free-2026-11-20",
@@ -1605,7 +1605,7 @@
         "video": null
       },
       "firstSeen": "2026-11-20T23:47:05.008Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-2172420-now_free-2026-11-26",
@@ -1640,7 +1640,7 @@
         "video": null
       },
       "firstSeen": "2026-11-26T06:45:31.842Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-2204560-now_free-2026-11-16",
@@ -1675,7 +1675,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/2204560/1395983723/c615143137c50e643b8ef2b0910e42519c19d514/1762786459/microtrailer.mp4"
       },
       "firstSeen": "2026-11-16T22:22:06.760Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-2215370-now_free-2026-11-20",
@@ -1708,7 +1708,7 @@
         "video": null
       },
       "firstSeen": "2026-11-20T23:47:05.008Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-2319240-now_free-2026-11-18",
@@ -1743,7 +1743,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/2319240/2080427509/bb1586b35810e76e7f2fbfdf2c59adefd05cb166/1794990236/microtrailer.mp4"
       },
       "firstSeen": "2026-11-18T16:45:44.990Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-2322410-now_free-2026-12-17",
@@ -1778,7 +1778,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/2322410/540299/db30cba2bed75b0fb4764a35790eefb6fffcffeb/1750906337/microtrailer.mp4"
       },
       "firstSeen": "2026-12-17T06:45:34.254Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-2327580-now_free-2026-12-16",
@@ -1813,7 +1813,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/2327580/546902/a96c3c79bdb3cdc0cfe3459bc66d426ed7d87130/1750907069/microtrailer.mp4"
       },
       "firstSeen": "2026-12-16T16:45:29.460Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-2331730-now_free-2026-11-22",
@@ -1848,7 +1848,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/2331730/1473733447/0244e8baa1c9b2e1578afd139598779e3774a0c9/1795306982/microtrailer.mp4"
       },
       "firstSeen": "2026-11-22T16:45:27.186Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-2375530-free_weekend-2026-12-10",
@@ -1921,7 +1921,7 @@
         "video": null
       },
       "firstSeen": "2026-12-16T20:00:37.346Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-2396931-now_free-2026-12-16",
@@ -1955,7 +1955,7 @@
         "video": null
       },
       "firstSeen": "2026-12-16T20:00:37.346Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-2399830-free_weekend-2026-12-10",
@@ -2029,7 +2029,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/24010/1458853278/67dde5e1bd0d23d4562b593712eb93621471cf21/1761057137/microtrailer.mp4"
       },
       "firstSeen": "2026-12-17T20:00:48.882Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-2416260-now_free-2026-11-25",
@@ -2064,7 +2064,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/2416260/330706999/84e05cd7cd37722b2cc29f5d386cd4150eed8352/1792586946/microtrailer.mp4"
       },
       "firstSeen": "2026-11-25T16:45:32.916Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-2444860-now_free-2026-12-11",
@@ -2099,7 +2099,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/2444860/570543/4bec6e4b57b17e0988f03c8f695644ddc81a98e6/1750919796/microtrailer.mp4"
       },
       "firstSeen": "2026-12-11T06:45:41.356Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-2457200-now_free-2026-11-18",
@@ -2132,7 +2132,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/2457200/621209/1dcf0afe41fafcb4643effcef8acca024dd6301e/1750921231/microtrailer.mp4"
       },
       "firstSeen": "2026-11-18T06:46:09.968Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-2495050-now_free-2026-12-05",
@@ -2167,7 +2167,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/2495050/589125/dcf5a6f700b7c23f09fe868ccfb1f296d262a20c/1750815866/microtrailer.mp4"
       },
       "firstSeen": "2026-12-05T06:45:34.358Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-2526660-now_free-2026-12-05",
@@ -2199,7 +2199,7 @@
         "video": null
       },
       "firstSeen": "2026-12-05T06:45:34.358Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-2604970-now_free-2026-12-07",
@@ -2234,7 +2234,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/2604970/607414/ec9588bd05cd030c2abaafb162e3da074fa436bc/1750935743/microtrailer.mp4"
       },
       "firstSeen": "2026-12-07T16:45:31.034Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-2692750-now_free-2026-12-09",
@@ -2269,7 +2269,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/2692750/818307/58f347763e0b49f6e2e7b3b1a49528f8e6d79008/1750944197/microtrailer.mp4"
       },
       "firstSeen": "2026-12-09T16:45:32.217Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-2730810-free_weekend-2026-12-03",
@@ -2343,7 +2343,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/2851220/786266/138ececd624db731a32ecbc34641dbe0451a0679/1750947600/microtrailer.mp4"
       },
       "firstSeen": "2026-12-14T20:00:37.799Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-2882340-now_free-2026-11-23",
@@ -2378,7 +2378,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/2882340/675225/5b91d3ecb8f2b809660c199510bf7cb566999d45/1750950336/microtrailer.mp4"
       },
       "firstSeen": "2026-11-23T16:45:33.540Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-2890000-now_free-2026-12-16",
@@ -2413,7 +2413,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/2890000/673364/67f61bf8da17dd789ac817ea36de62564fa6865c/1750951162/microtrailer.mp4"
       },
       "firstSeen": "2026-12-16T06:45:31.223Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-2943250-now_free-2026-11-16",
@@ -2448,7 +2448,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/2943250/652725303/87cd6002f83c3303aac0d6ba60cdf0331a29d045/1750890963/microtrailer.mp4"
       },
       "firstSeen": "2026-11-16T16:29:33.948Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-2972930-now_free-2026-12-04",
@@ -2483,7 +2483,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/2972930/694992/2c341be2eedb490143b07e9f043e6230f4dfe3f2/1750954337/microtrailer.mp4"
       },
       "firstSeen": "2026-12-04T16:45:25.589Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-2974050-now_free-2026-11-17",
@@ -2518,7 +2518,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/2974050/696065/c0b3a0317afabea05aefc2b6ae996d9bec385a13/1750954421/microtrailer.mp4"
       },
       "firstSeen": "2026-11-17T19:16:35.564Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-2982220-now_free-2026-11-23",
@@ -2553,7 +2553,7 @@
         "video": null
       },
       "firstSeen": "2026-11-23T06:45:28.881Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-3005690-now_free-2026-11-19",
@@ -2623,7 +2623,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/300970/727724/8e229de4080b6db7a2c6ba229a96c760bc8eeb00/1751261773/microtrailer.mp4"
       },
       "firstSeen": "2026-11-25T06:45:38.474Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-3010090-free_weekend-2026-12-04",
@@ -2697,7 +2697,7 @@
         "video": null
       },
       "firstSeen": "2026-12-15T06:45:30.012Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-3035180-now_free-2026-11-25",
@@ -2732,7 +2732,42 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/3035180/709230/75c4a6d3726dedee5378ad4c47b0d93cc4ab8dfb/1750959783/microtrailer.mp4"
       },
       "firstSeen": "2026-11-25T16:45:32.916Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
+    },
+    {
+      "id": "steam-3050660-now_free-2026-12-18",
+      "store": "steam",
+      "storeId": "3050660",
+      "type": "now_free",
+      "title": "Achieve-Its",
+      "isDlc": false,
+      "baseGame": null,
+      "originalPrice": null,
+      "currency": null,
+      "discount": null,
+      "startDate": null,
+      "endDate": null,
+      "url": "https://store.steampowered.com/app/3050660/",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3050660/library_600x900.jpg?t=1797540638",
+      "details": {
+        "tags": [
+          "Action",
+          "Aventure",
+          "Casual",
+          "Plateforme",
+          "Plateforme 2D"
+        ],
+        "description": "Welcome to Achieve-Its, the adorable and fast-paced platformer that challenges you to collect as many achievements as possible in record time! Dive into a vibrant, colorful world filled with cute characters, tricky obstacles, and a plethora of achievements waiting to be unlocked.",
+        "screenshots": [
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3050660/ss_e7e1ba148a1a02dffec76c54e5f65d5e05860057.600x338.jpg?t=1797540638",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3050660/ss_25ccead67262d1511dff1a12e6d1a69a900dbab1.600x338.jpg?t=1797540638",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3050660/1df53c7d84a3eb8be5b1d6632d4e34c62a3031dc/ss_1df53c7d84a3eb8be5b1d6632d4e34c62a3031dc.600x338.jpg?t=1797540638",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3050660/45f78c1ab01f9d53e8dfd66c350f91a0639951e8/ss_45f78c1ab01f9d53e8dfd66c350f91a0639951e8.600x338.jpg?t=1797540638"
+        ],
+        "video": "https://video.fastly.steamstatic.com/store_trailers/3050660/1810385179/bda81d72266f7f1696ae77f6b0149597cd3f81f1/1777050198/microtrailer.mp4"
+      },
+      "firstSeen": "2026-12-18T06:45:33.903Z",
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-3054410-now_free-2026-12-04",
@@ -2767,7 +2802,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/3054410/831817/10c3d19940b57f64074dda2bc58fd295e9670949/1750971129/microtrailer.mp4"
       },
       "firstSeen": "2026-12-04T16:45:25.589Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-3061570-now_free-2026-12-16",
@@ -2802,7 +2837,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/3061570/1770405876/5fc2f91e2809c1955bdff79a55174fed00d718e7/1750971599/microtrailer.mp4"
       },
       "firstSeen": "2026-12-16T20:00:37.346Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-3065800-free_weekend-2026-12-08",
@@ -2876,7 +2911,7 @@
         "video": null
       },
       "firstSeen": "2026-12-17T06:45:34.254Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-3096430-now_free-2026-12-14",
@@ -2911,7 +2946,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/3096430/793709/36cd88fd190465a31c944713c2aa84bda7045f7e/1750974415/microtrailer.mp4"
       },
       "firstSeen": "2026-12-14T16:45:27.642Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-3121360-now_free-2026-11-20",
@@ -2944,7 +2979,7 @@
         "video": null
       },
       "firstSeen": "2026-11-20T16:45:28.412Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-317470-now_free-2026-11-22",
@@ -2979,7 +3014,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/317470/24076/5159a33a539ab11f46338c58a230f261e4cb3eb0/1751270163/microtrailer.mp4"
       },
       "firstSeen": "2026-11-22T16:45:27.186Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-3225730-now_free-2026-12-11",
@@ -3014,7 +3049,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/3225730/758630797/ffac338356e21dca07c731ea11d23c476744d318/1769982722/microtrailer.mp4"
       },
       "firstSeen": "2026-12-11T16:45:28.033Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-331340-now_free-2026-12-08",
@@ -3049,7 +3084,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/331340/29829/5102c2dac5bb32cdca7e8f19b9e9c0a3dfabb693/1751272601/microtrailer.mp4"
       },
       "firstSeen": "2026-12-08T16:45:28.141Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-3327820-now_free-2026-11-20",
@@ -3084,7 +3119,7 @@
         "video": null
       },
       "firstSeen": "2026-11-20T23:47:05.008Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-3349040-now_free-2026-11-20",
@@ -3119,7 +3154,7 @@
         "video": null
       },
       "firstSeen": "2026-11-20T16:45:28.412Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-3450310-free_weekend-2026-12-14",
@@ -3193,7 +3228,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/3454890/978047212/f78f925c8402a431d7ca04ffc5ff69018273a2f8/1778846508/microtrailer.mp4"
       },
       "firstSeen": "2026-12-09T06:45:29.699Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-3480430-now_free-2026-11-29",
@@ -3228,7 +3263,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/3480430/815954/32b5104f777a6ae60a0a73c9ffe3c7d011aeb57e/1750854707/microtrailer.mp4"
       },
       "firstSeen": "2026-11-29T16:45:31.045Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-3482740-now_free-2026-12-10",
@@ -3263,7 +3298,7 @@
         "video": null
       },
       "firstSeen": "2026-12-10T23:57:09.871Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-3500910-now_free-2026-12-11",
@@ -3298,7 +3333,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/3500910/1562805927/2ed93aec7a1f88cc8544f0f1b7a5d34b73dc2d28/1750856266/microtrailer.mp4"
       },
       "firstSeen": "2026-12-11T16:45:28.033Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-3524570-now_free-2026-11-17",
@@ -3333,7 +3368,7 @@
         "video": null
       },
       "firstSeen": "2026-11-17T16:30:15.932Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-3526260-now_free-2026-11-18",
@@ -3368,7 +3403,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/3526260/828667/90a998b2def36fc3e5f437967c87f22463f4c9d1/1750858277/microtrailer.mp4"
       },
       "firstSeen": "2026-11-18T06:46:09.968Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-3528300-now_free-2026-11-23",
@@ -3403,7 +3438,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/3528300/1435757157/f3caf05f7c1c62380094a33f7f2efcf9484ac6f3/1750858429/microtrailer.mp4"
       },
       "firstSeen": "2026-11-23T16:45:33.540Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-3652860-now_free-2026-12-11",
@@ -3438,7 +3473,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/3652860/957947670/7562ebfc5fa87b2e27476a7220b7d3029c1779ed/1790272085/microtrailer.mp4"
       },
       "firstSeen": "2026-12-11T16:45:28.033Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-3668990-now_free-2026-11-20",
@@ -3473,7 +3508,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/3668990/869844/1a354bdf836e008891343e50234f29c04be702b5/1750420513/microtrailer.mp4"
       },
       "firstSeen": "2026-11-20T06:45:29.952Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-3736240-now_free-2026-11-19",
@@ -3508,7 +3543,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/3736240/956230520/f722dbb6c7594725dac96a1042d2cd9acac10171/1771259695/microtrailer.mp4"
       },
       "firstSeen": "2026-11-19T03:31:52.387Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-3744380-now_free-2026-11-24",
@@ -3542,7 +3577,7 @@
         "video": null
       },
       "firstSeen": "2026-11-24T06:45:28.755Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-3870940-now_free-2026-12-02",
@@ -3577,7 +3612,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/3870940/406456604/9202ee7ef96cf79ddd3d6faef2cf74340151c30a/1792775050/microtrailer.mp4"
       },
       "firstSeen": "2026-12-02T06:45:48.405Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-3896600-free_to_keep-2026-12-03",
@@ -3683,7 +3718,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/3951050/174886331/db136ab5f696e6ee79bdf23b89315bce81c9541f/1758154743/microtrailer.mp4"
       },
       "firstSeen": "2026-12-03T06:45:33.526Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-3984690-now_free-2026-12-17",
@@ -3718,7 +3753,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/3984690/70233821/e9f02a5f9795fd15b2ab85d748bdf79825b7cc54/1756120412/microtrailer.mp4"
       },
       "firstSeen": "2026-12-17T20:00:48.882Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4020320-now_free-2026-12-02",
@@ -3753,7 +3788,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/4020320/346945041/ff607d4ca3a097011af7788ce121d587ab100546/1782771560/microtrailer.mp4"
       },
       "firstSeen": "2026-12-02T06:45:48.405Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4126040-now_free-2026-12-09",
@@ -3788,7 +3823,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/4126040/1520121015/325e07c17641aecd78e645f2cf98bf6cb044d2b4/1796976284/microtrailer.mp4"
       },
       "firstSeen": "2026-12-09T16:45:32.217Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4127470-now_free-2026-11-16",
@@ -3858,7 +3893,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/4147420/1936852989/6a176ae3820c258e17d0f566891b5735fe6159db/1763458537/microtrailer.mp4"
       },
       "firstSeen": "2026-11-30T16:45:29.967Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4168430-now_free-2026-12-04",
@@ -3893,7 +3928,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/4168430/857745694/30e95699a46db833d55c731fea9b16244fc1fb96/1764856512/microtrailer.mp4"
       },
       "firstSeen": "2026-12-04T06:45:27.308Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4182060-now_free-2026-11-16",
@@ -3928,7 +3963,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/4182060/2097959363/5a7403f3a15d6d2ebf1687692824da1480b23108/1767541848/microtrailer.mp4"
       },
       "firstSeen": "2026-11-16T22:22:06.760Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4189990-now_free-2026-11-24",
@@ -3963,7 +3998,7 @@
         "video": null
       },
       "firstSeen": "2026-11-24T06:45:28.755Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4225810-now_free-2026-11-23",
@@ -3999,7 +4034,7 @@
         "video": null
       },
       "firstSeen": "2026-11-23T06:45:28.881Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4251580-now_free-2026-12-06",
@@ -4034,7 +4069,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/4251580/1776276223/967f0ab59a9ba0159db419d6ab2c74e0bd06324c/1765579171/microtrailer.mp4"
       },
       "firstSeen": "2026-12-06T06:45:29.841Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4261200-now_free-2026-11-24",
@@ -4072,7 +4107,7 @@
         "video": null
       },
       "firstSeen": "2026-11-24T06:45:28.755Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4286400-now_free-2026-11-20",
@@ -4107,7 +4142,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/4286400/1658555001/754de1ae1a1557583726e967e35e289668332ec7/1766773050/microtrailer.mp4"
       },
       "firstSeen": "2026-11-20T06:45:29.952Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4379960-now_free-2026-11-28",
@@ -4142,7 +4177,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/4379960/391735889/54b4b278b246a95892439db98af38f25337a8c9f/1782454395/microtrailer.mp4"
       },
       "firstSeen": "2026-11-28T06:45:31.166Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4423220-now_free-2026-12-09",
@@ -4177,7 +4212,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/4423220/1941995406/37f469bf134bc24fc27cc9327941ac17826040fe/1772121144/microtrailer.mp4"
       },
       "firstSeen": "2026-12-09T16:45:32.217Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4430500-now_free-2026-12-05",
@@ -4212,7 +4247,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/4430500/1142435541/c78f89d0a3f5820494b20f520dc52fc075d80cd1/1794919135/microtrailer.mp4"
       },
       "firstSeen": "2026-12-05T16:45:29.088Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4449700-now_free-2026-11-14",
@@ -4247,7 +4282,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/4449700/813077377/4c59ad0be44f32314448c58b4e68ce5dbcedfff6/1778619343/microtrailer.mp4"
       },
       "firstSeen": "2026-11-14T19:56:03.232Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4492520-now_free-2026-11-17",
@@ -4282,7 +4317,7 @@
         "video": null
       },
       "firstSeen": "2026-11-17T06:46:07.196Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4514600-now_free-2026-11-16",
@@ -4317,7 +4352,7 @@
         "video": null
       },
       "firstSeen": "2026-11-16T22:22:06.760Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4570070-now_free-2026-12-03",
@@ -4352,7 +4387,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/4570070/785998273/27a39609d7bf36dc15f806157e07537e4deb3cca/1787679379/microtrailer.mp4"
       },
       "firstSeen": "2026-12-03T06:45:33.526Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4580510-now_free-2026-12-10",
@@ -4387,7 +4422,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/4580510/2086997827/f8573d5ebc8e3870d2c4050819f56abf67c77350/1785075383/microtrailer.mp4"
       },
       "firstSeen": "2026-12-10T23:57:09.871Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4611710-now_free-2026-11-26",
@@ -4422,7 +4457,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/4611710/884459523/b5da1c166b86839cf1037e0520a2168a4a4fd19f/1790386603/microtrailer.mp4"
       },
       "firstSeen": "2026-11-26T06:45:31.842Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4631030-now_free-2026-12-15",
@@ -4457,7 +4492,7 @@
         "video": null
       },
       "firstSeen": "2026-12-15T16:45:35.158Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4639130-now_free-2026-11-20",
@@ -4492,7 +4527,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/4639130/1168554881/aa3045c17012e26095a8591632ba50d7d49ec28f/1795127759/microtrailer.mp4"
       },
       "firstSeen": "2026-11-20T06:45:29.952Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4680240-free_to_keep-2026-12-17",
@@ -4530,7 +4565,7 @@
         "video": null
       },
       "firstSeen": "2026-12-17T20:00:48.882Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4706850-now_free-2026-12-07",
@@ -4565,7 +4600,7 @@
         "video": null
       },
       "firstSeen": "2026-12-07T16:45:31.034Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4710390-now_free-2026-11-20",
@@ -4600,7 +4635,7 @@
         "video": null
       },
       "firstSeen": "2026-11-20T06:45:29.952Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4712520-now_free-2026-12-17",
@@ -4635,7 +4670,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/4712520/2028909807/678389bce468dc770b0858f4f474a04feb7b3a8e/1778307015/microtrailer.mp4"
       },
       "firstSeen": "2026-12-17T20:00:48.882Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4713690-now_free-2026-12-16",
@@ -4673,7 +4708,7 @@
         "video": null
       },
       "firstSeen": "2026-12-16T20:00:37.346Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4731350-now_free-2026-12-10",
@@ -4708,7 +4743,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/4731350/692301266/9192348c055fa6dde85230048d974946ce315b41/1781795264/microtrailer.mp4"
       },
       "firstSeen": "2026-12-10T23:57:09.871Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-475230-now_free-2026-12-15",
@@ -4743,7 +4778,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/475230/63796/deb198d2b806e1d089f8abe47c18a0ae65693056/1751290883/microtrailer.mp4"
       },
       "firstSeen": "2026-12-15T06:45:30.012Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4764310-now_free-2026-11-16",
@@ -4778,7 +4813,7 @@
         "video": null
       },
       "firstSeen": "2026-11-16T22:22:06.760Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4781450-now_free-2026-12-08",
@@ -4813,7 +4848,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/4781450/704411331/cc4b7913da389cd7962a55258c7bb8cbc205c0ef/1796658505/microtrailer.mp4"
       },
       "firstSeen": "2026-12-08T06:45:41.380Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4782420-now_free-2026-11-14",
@@ -4848,7 +4883,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/4782420/1715838167/55fc500f9ed61d9722c0ad4576fb965b891a6be2/1779802567/microtrailer.mp4"
       },
       "firstSeen": "2026-11-14T19:56:03.232Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4783880-now_free-2026-11-23",
@@ -4883,7 +4918,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/4783880/1731732976/ead17139323b94e1277313eba31a4f57a9e2c023/1784755097/microtrailer.mp4"
       },
       "firstSeen": "2026-11-23T16:45:33.540Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4816900-now_free-2026-11-28",
@@ -4918,7 +4953,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/4816900/515391541/651c36dce92f6761ff6a78fa7addad96377b7b77/1782398303/microtrailer.mp4"
       },
       "firstSeen": "2026-11-28T06:45:31.166Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4839860-now_free-2026-11-16",
@@ -4956,7 +4991,7 @@
         "video": null
       },
       "firstSeen": "2026-11-16T16:29:33.948Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4842560-now_free-2026-11-18",
@@ -4992,7 +5027,7 @@
         "video": null
       },
       "firstSeen": "2026-11-18T06:46:09.968Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4869940-now_free-2026-12-16",
@@ -5024,7 +5059,7 @@
         "video": null
       },
       "firstSeen": "2026-12-16T20:00:37.346Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4952950-now_free-2026-11-18",
@@ -5059,7 +5094,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/4952950/1038294877/f8a87cf4f0f9158c18e69892a288981f76295823/1789935419/microtrailer.mp4"
       },
       "firstSeen": "2026-11-18T06:46:09.968Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4954960-now_free-2026-12-16",
@@ -5094,7 +5129,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/4954960/1668478575/6c13093eca675430e23e15cd2f1a92b5972efea1/1796675606/microtrailer.mp4"
       },
       "firstSeen": "2026-12-16T16:45:29.460Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4962090-now_free-2026-11-18",
@@ -5129,7 +5164,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/4962090/312516610/3a31d38764e055b692306d799add314d5b94a6e0/1785226376/microtrailer.mp4"
       },
       "firstSeen": "2026-11-18T06:46:09.968Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4969340-now_free-2026-12-10",
@@ -5164,7 +5199,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/4969340/635222275/74c1906f13b080c17ef4c43205b8a3a4e17185c0/1790071651/microtrailer.mp4"
       },
       "firstSeen": "2026-12-10T16:45:29.357Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4979120-now_free-2026-12-03",
@@ -5199,7 +5234,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/4979120/1004559565/f8ca0f490f6b267042cdbfeb3e3222eb2016ce1a/1789045853/microtrailer.mp4"
       },
       "firstSeen": "2026-12-03T16:45:29.868Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4985690-now_free-2026-11-19",
@@ -5234,7 +5269,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/4985690/1826771928/6c72d95cf4aaf4bfdbea732a3b5d6c426379f43b/1788904089/microtrailer.mp4"
       },
       "firstSeen": "2026-11-19T03:31:52.387Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4993520-now_free-2026-12-15",
@@ -5269,7 +5304,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/4993520/470849366/e25951a043559afaf06e793af5802eaabb5cc550/1784921240/microtrailer.mp4"
       },
       "firstSeen": "2026-12-15T20:00:40.007Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4997050-now_free-2026-12-04",
@@ -5304,7 +5339,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/4997050/1655796302/dfee0e9ed3139b198a756ba6b24c8e98174f74bd/1786628245/microtrailer.mp4"
       },
       "firstSeen": "2026-12-04T16:45:25.589Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-4999000-now_free-2026-11-27",
@@ -5339,7 +5374,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/4999000/144488956/971a4288f632d81f0c8f8fb74bf62443a26b0dfe/1789752865/microtrailer.mp4"
       },
       "firstSeen": "2026-11-27T16:45:30.138Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-5005100-now_free-2026-11-23",
@@ -5374,7 +5409,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/5005100/614061403/84174d892807332ec0b6f7deb5b3802fb542fe8d/1787494366/microtrailer.mp4"
       },
       "firstSeen": "2026-11-23T16:45:33.540Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-5010120-now_free-2026-11-22",
@@ -5409,7 +5444,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/5010120/915500272/3093d1e9bca5597de78449f36d2390a78abc8d5a/1797179087/microtrailer.mp4"
       },
       "firstSeen": "2026-11-22T16:45:27.186Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-5020530-now_free-2026-12-04",
@@ -5518,7 +5553,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/5032660/1187126250/6e301ad9c0cadfca2f17cf84fdcae25c00c15386/1792582116/microtrailer.mp4"
       },
       "firstSeen": "2026-11-20T16:45:28.412Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-5043860-now_free-2026-11-24",
@@ -5553,7 +5588,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/5043860/293322801/47c069cf7a37219058b3caf8ca7aeadaad0417fc/1788396332/microtrailer.mp4"
       },
       "firstSeen": "2026-11-24T16:45:30.065Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-5045510-now_free-2026-12-02",
@@ -5588,7 +5623,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/5045510/127580596/7919feedb5563464f6ffcf73f32c4a91fa664b3f/1787461065/microtrailer.mp4"
       },
       "firstSeen": "2026-12-02T16:45:32.807Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-5049780-now_free-2026-11-20",
@@ -5623,7 +5658,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/5049780/1618566255/56a4c7ffbc37253a699105049149902c0152011a/1788188698/microtrailer.mp4"
       },
       "firstSeen": "2026-11-20T16:45:28.412Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-5062180-now_free-2026-12-17",
@@ -5658,7 +5693,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/5062180/270369078/2f7c81cde112a9a3c31bb3e7df872e12aba0ee48/1786595545/microtrailer.mp4"
       },
       "firstSeen": "2026-12-17T16:45:32.643Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-5077560-now_free-2026-12-09",
@@ -5693,7 +5728,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/5077560/964492665/878784e5b6e201da011a3eec94a1486a61be9e3b/1786397242/microtrailer.mp4"
       },
       "firstSeen": "2026-12-09T06:45:29.699Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-5103400-now_free-2026-12-04",
@@ -5728,7 +5763,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/5103400/389593010/237d4276ffdc4493eb1088b6a4568b7c676dbdc3/1787845973/microtrailer.mp4"
       },
       "firstSeen": "2026-12-04T06:45:27.308Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-5111440-now_free-2026-12-10",
@@ -5763,7 +5798,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/5111440/2065847825/63812db87ef5cbfbb83b72215cef2b973255af7c/1795594926/microtrailer.mp4"
       },
       "firstSeen": "2026-12-10T23:57:09.871Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-513860-now_free-2026-11-20",
@@ -5796,7 +5831,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/513860/80857/2428e00fe8cd9a8d5b93bc7ab7c54bc1367ff9dc/1751295808/microtrailer.mp4"
       },
       "firstSeen": "2026-11-20T16:45:28.412Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-5155390-now_free-2026-12-15",
@@ -5831,7 +5866,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/5155390/770972316/221742b16362e844a7755575ce952c41716b9110/1788326311/microtrailer.mp4"
       },
       "firstSeen": "2026-12-15T06:45:30.012Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-5162870-now_free-2026-11-17",
@@ -5901,7 +5936,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/5162870/2062537242/6f0974e9c0eac162947df0dbf9e2d90b61615bf2/1789498041/microtrailer.mp4"
       },
       "firstSeen": "2026-12-10T06:45:31.344Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-5182380-now_free-2026-12-08",
@@ -5936,7 +5971,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/5182380/108754502/9c2c100a28a2c39550eb94ec1bd14d1757a115fb/1789627073/microtrailer.mp4"
       },
       "firstSeen": "2026-12-08T06:45:41.380Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-5182640-now_free-2026-12-03",
@@ -5971,7 +6006,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/5182640/1641241576/4893f11dd81e20776c94339dcbcf2b25874100cc/1791756312/microtrailer.mp4"
       },
       "firstSeen": "2026-12-03T06:45:33.526Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-5218930-now_free-2026-11-16",
@@ -6006,7 +6041,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/5218930/2051266039/7a453a1acf64321147c5c5f40b8e603c71e59635/1792314841/microtrailer.mp4"
       },
       "firstSeen": "2026-11-16T16:29:33.948Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-5230050-now_free-2026-11-16",
@@ -6036,7 +6071,7 @@
         "video": null
       },
       "firstSeen": "2026-11-16T22:22:06.760Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-5268650-now_free-2026-11-23",
@@ -6071,7 +6106,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/5268650/45152159/d0b91de82fd7b903d6df76ed2d15fa023b91b157/1790182443/microtrailer.mp4"
       },
       "firstSeen": "2026-11-23T16:45:33.540Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-5278050-now_free-2026-12-04",
@@ -6106,7 +6141,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/5278050/1169354778/0a6377c3a733df972e556715ba13a428dd620b45/1792776100/microtrailer.mp4"
       },
       "firstSeen": "2026-12-04T06:45:27.308Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-5300220-now_free-2026-12-11",
@@ -6141,7 +6176,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/5300220/318475556/2e25a697221ecef04c9bf3eff92ec619a528139b/1791169587/microtrailer.mp4"
       },
       "firstSeen": "2026-12-11T16:45:28.033Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-5313620-now_free-2026-11-20",
@@ -6176,7 +6211,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/5313620/307352814/d805c72cf3d237b5116dd1127a73aee5f89d1454/1790096311/microtrailer.mp4"
       },
       "firstSeen": "2026-11-20T06:45:29.952Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-5336280-now_free-2026-12-03",
@@ -6211,7 +6246,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/5336280/1873299597/51549d3130fff598019ea346b80d801abd50657e/1794449813/microtrailer.mp4"
       },
       "firstSeen": "2026-12-03T16:45:29.868Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-5353370-now_free-2026-12-17",
@@ -6227,7 +6262,7 @@
       "startDate": null,
       "endDate": null,
       "url": "https://store.steampowered.com/app/5353370/",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5353370/ee7ef9da0310d3070469f860ee6dfbb8e36fbbe0/library_capsule.jpg?t=1797533931",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5353370/ee7ef9da0310d3070469f860ee6dfbb8e36fbbe0/library_capsule.jpg?t=1797556392",
       "details": {
         "tags": [
           "Action et aventure",
@@ -6236,17 +6271,17 @@
           "Animaux",
           "Chasse"
         ],
-        "description": "Une aventure coop en ligne toute mignonne où les animaux que tu élèves se battent à tes côtés. Fais éclore un œuf, élève un coq, un chaton et un chiot, puis prends ton arc et chassez ensemble les loups et les ours. Explore la nature, sauve tes amis et fais équipe avec d'autres joueurs.",
+        "description": "Une aventure coop en ligne toute mignonne où les animaux que tu élèves se battent à tes côtés. Fais éclore un œuf, élève un coq, un chaton et un chiot, puis prends ton arc et chassez ensemble les loups et les ours. Explore la nature, sauve tes amis et fais équipe avec d'autres joueurs. Jeu gratuit.",
         "screenshots": [
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5353370/6a06a8c3356adc05fe64b26d3c0132868ddd4b14/ss_6a06a8c3356adc05fe64b26d3c0132868ddd4b14.600x338.jpg?t=1797533931",
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5353370/5f7271cce3d1f1eecb70e2db7686bc164fc157f2/ss_5f7271cce3d1f1eecb70e2db7686bc164fc157f2.600x338.jpg?t=1797533931",
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5353370/1cf79757132ff654ca68bf03585fe1dc0da7b6a5/ss_1cf79757132ff654ca68bf03585fe1dc0da7b6a5.600x338.jpg?t=1797533931",
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5353370/f4121503960dd57192eed9d4176bab649fe97420/ss_f4121503960dd57192eed9d4176bab649fe97420.600x338.jpg?t=1797533931"
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5353370/6a06a8c3356adc05fe64b26d3c0132868ddd4b14/ss_6a06a8c3356adc05fe64b26d3c0132868ddd4b14.600x338.jpg?t=1797556392",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5353370/5f7271cce3d1f1eecb70e2db7686bc164fc157f2/ss_5f7271cce3d1f1eecb70e2db7686bc164fc157f2.600x338.jpg?t=1797556392",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5353370/1cf79757132ff654ca68bf03585fe1dc0da7b6a5/ss_1cf79757132ff654ca68bf03585fe1dc0da7b6a5.600x338.jpg?t=1797556392",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5353370/f4121503960dd57192eed9d4176bab649fe97420/ss_f4121503960dd57192eed9d4176bab649fe97420.600x338.jpg?t=1797556392"
         ],
         "video": "https://video.fastly.steamstatic.com/store_trailers/5353370/458286765/76103158c621b921359ba0c79a8dfeb7ed2a63fa/1796557913/microtrailer.mp4"
       },
       "firstSeen": "2026-12-17T20:00:48.882Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-5366400-now_free-2026-12-10",
@@ -6281,7 +6316,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/5366400/747002613/29d6aa6e036d5e4ac25ba6335347deb9fddaed63/1795483806/microtrailer.mp4"
       },
       "firstSeen": "2026-12-10T23:57:09.871Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-5370800-now_free-2026-12-11",
@@ -6319,7 +6354,40 @@
         "video": null
       },
       "firstSeen": "2026-12-11T06:45:41.356Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
+    },
+    {
+      "id": "steam-539650-now_free-2026-12-18",
+      "store": "steam",
+      "storeId": "539650",
+      "type": "now_free",
+      "title": "TwelveSky 2 Classic",
+      "isDlc": false,
+      "baseGame": null,
+      "originalPrice": null,
+      "currency": null,
+      "discount": null,
+      "startDate": null,
+      "endDate": null,
+      "url": "https://store.steampowered.com/app/539650/",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/539650/library_600x900.jpg?t=1797547859",
+      "details": {
+        "tags": [
+          "Massivement multijoueur",
+          "Action",
+          "MMORPG"
+        ],
+        "description": "Explore an imaginative world, filled with Martial Arts and Adventure, as you delve into the intricate tapestry of Ancient China. If you are a fan of Wuxia, you will definitely LOVE TwelveSky2!",
+        "screenshots": [
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/539650/ss_4ede60ba0aad3c31a4dba63594abb45249ae3cc1.600x338.jpg?t=1797547859",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/539650/ss_ad8ed30aee397cb015ed7bd89ceda6e398346af7.600x338.jpg?t=1797547859",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/539650/ss_17f82c0baa7f5166c16880a177121419ee7994c6.600x338.jpg?t=1797547859",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/539650/ss_8219533cb3be4e3e624eafa36c838f7e76b81daf.600x338.jpg?t=1797547859"
+        ],
+        "video": "https://video.fastly.steamstatic.com/store_trailers/539650/82812/537df813a27e6a8c0e3a91c36914619ce149e63a/1751299315/microtrailer.mp4"
+      },
+      "firstSeen": "2026-12-18T06:45:33.903Z",
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-5403780-now_free-2026-12-15",
@@ -6354,7 +6422,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/5403780/1349119706/0594d4163aca0a90902c93574dcac4dc72c6e096/1796116696/microtrailer.mp4"
       },
       "firstSeen": "2026-12-15T20:00:40.007Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-576400-now_free-2026-11-25",
@@ -6389,7 +6457,7 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/576400/88220/f0886e06b2782c05afdecfd52de4e28e08823aa0/1751304158/microtrailer.mp4"
       },
       "firstSeen": "2026-11-25T16:45:32.916Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-590830-now_free-2026-12-15",
@@ -6424,7 +6492,7 @@
         "video": null
       },
       "firstSeen": "2026-12-15T16:45:35.158Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-594080-now_free-2026-11-25",
@@ -6456,7 +6524,7 @@
         "video": null
       },
       "firstSeen": "2026-11-25T16:45:32.916Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-704690-now_free-2026-11-25",
@@ -6491,7 +6559,7 @@
         "video": null
       },
       "firstSeen": "2026-11-25T16:45:32.916Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-938260-now_free-2026-11-18",
@@ -6525,14 +6593,14 @@
         "video": "https://video.fastly.steamstatic.com/store_trailers/938260/186007/5b4f35fa3a3a7ad5df6187162e1289d61f9aa351/1751166377/microtrailer.mp4"
       },
       "firstSeen": "2026-11-18T16:45:44.990Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     },
     {
       "id": "steam-990090-now_free-2026-12-02",
       "store": "steam",
       "storeId": "990090",
       "type": "now_free",
-      "title": "The Dandelion Girl: Don't You Remember Me?",
+      "title": "The Dandelion Girl: Director's Cut",
       "isDlc": false,
       "baseGame": null,
       "originalPrice": null,
@@ -6541,7 +6609,7 @@
       "startDate": null,
       "endDate": null,
       "url": "https://store.steampowered.com/app/990090/",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990090/ac3d8311dc67a33f317b3a9529227ade16181f23/library_capsule.jpg?t=1797381110",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990090/ac3d8311dc67a33f317b3a9529227ade16181f23/library_capsule.jpg?t=1797557343",
       "details": {
         "tags": [
           "Roman graphique",
@@ -6552,15 +6620,15 @@
         ],
         "description": "In the summer of 1963, a lonely man encounters a mysterious girl who claims to have traveled 240 years into the past. A short, bittersweet visual novel about love, memory, and the peculiar feeling that you've met someone before.",
         "screenshots": [
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990090/b39ebac662223eca446e59b7eed2fc42e392e877/ss_b39ebac662223eca446e59b7eed2fc42e392e877.600x338.jpg?t=1797381110",
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990090/ef79b70775c2dd587cd99f188a795aa32e9d59b0/ss_ef79b70775c2dd587cd99f188a795aa32e9d59b0.600x338.jpg?t=1797381110",
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990090/bda73b5cad140badfb937e978d0bdb06bf9d643e/ss_bda73b5cad140badfb937e978d0bdb06bf9d643e.600x338.jpg?t=1797381110",
-          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990090/cfa50bbf2c89f17b007a6e9fbc716643f62dfd7e/ss_cfa50bbf2c89f17b007a6e9fbc716643f62dfd7e.600x338.jpg?t=1797381110"
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990090/b39ebac662223eca446e59b7eed2fc42e392e877/ss_b39ebac662223eca446e59b7eed2fc42e392e877.600x338.jpg?t=1797557343",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990090/ef79b70775c2dd587cd99f188a795aa32e9d59b0/ss_ef79b70775c2dd587cd99f188a795aa32e9d59b0.600x338.jpg?t=1797557343",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990090/bda73b5cad140badfb937e978d0bdb06bf9d643e/ss_bda73b5cad140badfb937e978d0bdb06bf9d643e.600x338.jpg?t=1797557343",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990090/cfa50bbf2c89f17b007a6e9fbc716643f62dfd7e/ss_cfa50bbf2c89f17b007a6e9fbc716643f62dfd7e.600x338.jpg?t=1797557343"
         ],
         "video": null
       },
       "firstSeen": "2026-12-02T06:45:48.405Z",
-      "lastSeen": "2026-12-17T20:00:48.882Z"
+      "lastSeen": "2026-12-18T06:45:33.903Z"
     }
   ]
 }
