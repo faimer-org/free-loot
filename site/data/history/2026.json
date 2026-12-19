@@ -152,6 +152,40 @@
         ],
         "video": "https://video.fastly.steamstatic.com/store_trailers/949230/1520289042/151ea02f187729b5aa0d7da491dfd8fd9c34da5e/1772640568/microtrailer.mp4"
       }
+    },
+    {
+      "id": "epic-02d659f31e1c43a78c43fd9fd9edc089-9975548b6d404a94b8a9bdb34cad49e9-free_to_keep-2026-11-12",
+      "store": "epic",
+      "storeId": "02d659f31e1c43a78c43fd9fd9edc089:9975548b6d404a94b8a9bdb34cad49e9",
+      "type": "free_to_keep",
+      "title": "Knightica",
+      "isDlc": false,
+      "baseGame": null,
+      "originalPrice": 1349,
+      "currency": "EUR",
+      "startDate": "2026-11-12T16:00:00.000Z",
+      "endDate": "2026-11-19T16:00:00.000Z",
+      "url": "https://store.epicgames.com/fr/p/knightica-3be45c",
+      "image": "https://cdn1.epicgames.com/spt-assets/357100ca5613420e98208c5f14585e9d/knightica-1xc3d.png",
+      "firstSeen": "2026-11-14T04:32:29.368Z",
+      "lastSeen": "2026-11-19T06:45:42.684Z",
+      "details": {
+        "tags": [
+          "Autobattler",
+          "Défense de tours",
+          "Construction de decks",
+          "Tour par tour",
+          "Roguelike"
+        ],
+        "description": "Recrutez des unités puissantes, placez-les stratégiquement et trouvez les meilleures synergies dans cet Autobattler Roguelike ! Knightica vous permet de guider une bande à travers de nombreux défis pour libérer les royaumes. Découvrez des combinaisons optimales, tissez de puissants enchantements, affrontez de dangereux monstres et menez votre armée à la victoire !",
+        "screenshots": [
+          "https://cdn1.epicgames.com/spt-assets/357100ca5613420e98208c5f14585e9d/knightica-aqy9g.png?h=338&quality=medium&resize=1&w=600",
+          "https://cdn1.epicgames.com/spt-assets/357100ca5613420e98208c5f14585e9d/knightica-1ibrb.png?h=338&quality=medium&resize=1&w=600",
+          "https://cdn1.epicgames.com/spt-assets/357100ca5613420e98208c5f14585e9d/knightica-11a8u.png?h=338&quality=medium&resize=1&w=600",
+          "https://cdn1.epicgames.com/spt-assets/357100ca5613420e98208c5f14585e9d/knightica-v0pin.png?h=338&quality=medium&resize=1&w=600"
+        ],
+        "video": null
+      }
     }
   ]
 }
