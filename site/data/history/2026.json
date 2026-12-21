@@ -186,6 +186,41 @@
         ],
         "video": null
       }
+    },
+    {
+      "id": "steam-4127470-now_free-2026-11-16",
+      "store": "steam",
+      "storeId": "4127470",
+      "type": "now_free",
+      "title": "Seconda",
+      "isDlc": false,
+      "baseGame": null,
+      "originalPrice": null,
+      "currency": null,
+      "discount": null,
+      "startDate": null,
+      "endDate": "2026-11-20T23:47:05.008Z",
+      "url": "https://store.steampowered.com/app/4127470/",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4127470/848ec6dae4538ed2748dacf36b54f40f4955acd6/library_capsule.jpg?t=1795011129",
+      "details": {
+        "tags": [
+          "Aventure",
+          "Action",
+          "Action et aventure",
+          "Tir",
+          "Exploration"
+        ],
+        "description": "Trapped in a dying city, Aurora must repair a radio to escape. Stay out of sight, watch your noise, manage your weapons and make choices that will determine how your story ends.",
+        "screenshots": [
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4127470/a098a959031bf7e79babc2b27d063762218d6a08/ss_a098a959031bf7e79babc2b27d063762218d6a08.600x338.jpg?t=1795011129",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4127470/e10c0c077075e817118923a414ce9a88c5f63203/ss_e10c0c077075e817118923a414ce9a88c5f63203.600x338.jpg?t=1795011129",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4127470/c50ab7965f869d10ce67c7fcbda3485b2ec814f5/ss_c50ab7965f869d10ce67c7fcbda3485b2ec814f5.600x338.jpg?t=1795011129",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4127470/e2796c0b753543e57d15fbca10b1bd90b1d69d3f/ss_e2796c0b753543e57d15fbca10b1bd90b1d69d3f.600x338.jpg?t=1795011129"
+        ],
+        "video": "https://video.fastly.steamstatic.com/store_trailers/4127470/1442818048/7dd6ba7021cdfc0c33aeeeb037ac08fbdc7c8002/1761151175/microtrailer.mp4"
+      },
+      "firstSeen": "2026-11-16T22:22:06.760Z",
+      "lastSeen": "2026-11-20T16:45:28.412Z"
     }
   ]
 }
