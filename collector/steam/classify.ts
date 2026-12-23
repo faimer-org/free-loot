@@ -50,24 +50,24 @@ export function classifySteamItem(item: StoreItem, context: ClassifyContext): St
     });
   }
 
-  // 2. Free to Keep : prix d'origine > 0, prix final à 0. La date de fin vient de la remise active.
+  // 2. Free to Keep : prix d'origine > 0, prix final à 0.
+  // La date de fin est dans `free_to_keep_ends` (observé le 2026-12-23) ; à défaut, celle de la remise active.
   if (originalPrice !== null && originalPrice > 0 && finalPrice === 0) {
-    const ends = (purchase?.active_discounts ?? [])
-      .map((discount) => discount.discount_end_date ?? 0)
-      .filter((end) => end > 0);
+    const discountEnds = (purchase?.active_discounts ?? []).map((discount) => discount.discount_end_date ?? 0);
+    const end = purchase?.free_to_keep_ends || Math.max(0, ...discountEnds) || null;
+    if (end !== null && end * 1000 <= now) return null; // terminée, prix pas encore remis à jour par Steam
     return detection(item, 'free_to_keep', {
       originalPrice,
       startDate: null,
-      endDate: ends.length > 0 ? toIso(Math.max(...ends)) : null,
+      endDate: end !== null ? toIso(end) : null,
     });
   }
 
-  // 3. Gratuit temporairement sans dates connues (champ `is_free_temporarily`, non observé en conditions réelles).
-  if (item.is_free_temporarily) {
-    return detection(item, 'free_weekend', { originalPrice, startDate: null, endDate: null });
-  }
+  // `is_free_temporarily` ne suffit pas à annoncer une offre : Train Simulator Classic le porte (avec `is_free`)
+  // alors qu'il est vendu 5,99 € et n'est pas offert (observé le 2026-12-23). Ce n'est pas non plus un jeu devenu gratuit.
+  if (item.is_free_temporarily) return null;
 
-  // 4. Devenu gratuit : gratuit, prix modifié depuis la dernière exécution, sorti depuis plus de 30 jours.
+  // 3. Devenu gratuit : gratuit, prix modifié depuis la dernière exécution, sorti depuis plus de 30 jours.
   // Une fois suivi, le jeu le reste tant qu'il est gratuit : son prix ne change plus aux exécutions suivantes.
   if (item.is_free) {
     const released = item.release?.steam_release_date;
