@@ -221,6 +221,45 @@
       },
       "firstSeen": "2026-11-16T22:22:06.760Z",
       "lastSeen": "2026-11-20T16:45:28.412Z"
+    },
+    {
+      "id": "steam-1158310-free_weekend-2026-11-19",
+      "store": "steam",
+      "storeId": "1158310",
+      "type": "free_weekend",
+      "title": "Crusader Kings III",
+      "isDlc": false,
+      "baseGame": null,
+      "originalPrice": 4999,
+      "currency": "EUR",
+      "discount": {
+        "price": 1499,
+        "percent": 70,
+        "endDate": "2026-11-30T18:00:00.000Z"
+      },
+      "startDate": "2026-11-19T18:00:00.000Z",
+      "endDate": "2026-11-23T18:00:00.000Z",
+      "url": "https://store.steampowered.com/app/1158310/",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1158310/library_600x900.jpg?t=1795448229",
+      "details": {
+        "tags": [
+          "Stratégie",
+          "Médiéval",
+          "Stratégie complexe",
+          "Simulation",
+          "RPG"
+        ],
+        "description": "Aimez, luttez, planifiez et atteignez la grandeur. Déterminez l'héritage de votre maison noble dans le jeu de grande stratégie tentaculaire de Crusader Kings III. La mort n'est qu'un début quand vous guidez votre dynastie dans cette riche simulation médiévale plus grande que nature.",
+        "screenshots": [
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1158310/5a5cc7c6cb732c954fb004bc13f5f82d99653825/ss_5a5cc7c6cb732c954fb004bc13f5f82d99653825.600x338.jpg?t=1795448229",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1158310/dfd4b10facb1199ce544cfddb2f0465d588d38b6/ss_dfd4b10facb1199ce544cfddb2f0465d588d38b6.600x338.jpg?t=1795448229",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1158310/2876207d25b4061a0ffd31deae7e80b6b8dc511f/ss_2876207d25b4061a0ffd31deae7e80b6b8dc511f.600x338.jpg?t=1795448229",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1158310/a561e2e3d5f9a861f50fd27ada7840892a3c09a0/ss_a561e2e3d5f9a861f50fd27ada7840892a3c09a0.600x338.jpg?t=1795448229"
+        ],
+        "video": null
+      },
+      "firstSeen": "2026-11-20T06:45:29.952Z",
+      "lastSeen": "2026-11-23T16:45:33.540Z"
     }
   ]
 }
