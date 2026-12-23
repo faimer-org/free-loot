@@ -23,6 +23,8 @@ export interface PurchaseOption {
   original_price_in_cents?: string;
   discount_pct?: number;
   active_discounts?: StoreDiscount[];
+  /** Free to Keep : fin de l'offre (secondes Unix), sans `active_discounts` (observé le 2026-12-23). */
+  free_to_keep_ends?: number;
 }
 
 export interface StoreItem {
@@ -34,6 +36,7 @@ export interface StoreItem {
   store_url_path?: string;
   type?: number;
   is_free?: boolean;
+  /** Peu fiable seul : reste vrai pour un jeu payant qui n'est pas offert (voir classify.ts). */
   is_free_temporarily?: boolean;
   related_items?: { parent_appid?: number };
   assets?: {

@@ -107,6 +107,8 @@ npx wrangler@4.156.2 deploy
 ## Points non vérifiés
 
 - **Free Weekend** : le champ `free_weekend` de `GetItems` est confirmé (4 Free Weekends détectés le 2026-11-14). On ne sait pas si chaque Free Weekend fait apparaître l'app dans `GetAppList` : ceux-ci y figuraient sur une fenêtre de 14 jours.
+- **`is_free_temporarily`** : ignoré, car il reste vrai pour un jeu payant (Train Simulator Classic, vendu 5,99 € le 2026-12-23, annoncé à tort en Free Weekend sans dates). On suppose qu'un vrai Free Weekend a toujours `free_weekend` avec ses dates : c'est le cas de tous les autres relevés.
+- **Fin d'un Free to Keep Steam** : lue dans `free_to_keep_ends` (champ non documenté ; 2 offres sur 2 conformes à la page du magasin le 2026-12-23).
 - **Devenu gratuit** : repose sur l'hypothèse que `price_change_number` est un compteur global croissant. La collecte journalise sa plage de valeurs pour la vérifier.
 - **Débit** : limites Steam non documentées ; environ 200 appels par 5 minutes pour `appdetails` selon la communauté.
 - **Planification** : le `schedule` de GitHub partait avec 4 à 10 h de retard ; remplacé par le Worker Cloudflare, ponctuel à la minute les 17 novembre 2026 à 7 h 45 et 17 h 45 (fuseau `Europe/Paris` bien pris en charge par `Intl` dans le runtime Workers). Aucune alerte en cas d'échec du Worker : seuls ses journaux Cloudflare le montrent.

@@ -14,6 +14,17 @@ const companyOfHeroes3 = (): StoreItem =>
   JSON.parse(readFileSync(new URL('./fixtures/steam-getitems-coh3-2026-11-14.json', import.meta.url), 'utf-8'))
     .response.store_items[0];
 
+// Réponse réelle de GetItems (2026-12-23) : Train Simulator Classic, payant (-80 %) mais encore marqué
+// `is_free` et `is_free_temporarily` ; un DLC de Train Sim World 7 offert jusqu'au 4 janvier 2027.
+const trains = (appid: number): StoreItem => {
+  const items: StoreItem[] = JSON.parse(
+    readFileSync(new URL('./fixtures/steam-getitems-trains-2026-12-23.json', import.meta.url), 'utf-8'),
+  ).response.store_items;
+  const found = items.find((candidate) => candidate.id === appid);
+  assert.ok(found);
+  return found;
+};
+
 const item = (appid: number): StoreItem => {
   const found = realItems().find((candidate) => candidate.id === appid);
   assert.ok(found);
@@ -68,6 +79,26 @@ describe('classifySteamItem', () => {
     assert.equal(result?.offer.discount, null);
     assert.equal(result?.offer.url, 'https://store.steampowered.com/app/227300/');
     assert.equal(result?.offer.isDlc, false);
+  });
+
+  it('lit la date de fin d’un Free to Keep dans free_to_keep_ends', () => {
+    const result = classifySteamItem(trains(4680240), { ...context(), now: new Date('2026-12-23T03:00:00Z') });
+    assert.equal(result?.offer.type, 'free_to_keep');
+    assert.equal(result?.offer.originalPrice, 599);
+    assert.equal(result?.offer.endDate, '2027-01-04T18:00:00.000Z');
+  });
+
+  it('ignore un Free to Keep terminé dont le prix est encore à 0', () => {
+    const later = { ...context(true), now: new Date('2027-01-04T18:00:00Z') };
+    assert.equal(classifySteamItem(trains(4680240), later), null);
+  });
+
+  it('ignore un jeu payant marqué is_free_temporarily, même si son prix vient de changer', () => {
+    const game = trains(24010);
+    assert.equal(game.is_free_temporarily, true);
+    const today = new Date('2026-12-23T03:00:00Z');
+    assert.equal(classifySteamItem(game, { ...context(), now: today }), null);
+    assert.equal(classifySteamItem(game, { ...context(true), now: today }), null, 'pas « devenu gratuit »');
   });
 
   it('signale un DLC et l’appid de son jeu de base', () => {

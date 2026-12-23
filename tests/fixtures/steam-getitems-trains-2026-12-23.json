@@ -1,0 +1,200 @@
+{
+  "response": {
+    "store_items": [
+      {
+        "item_type": 0,
+        "id": 24010,
+        "success": 1,
+        "visible": true,
+        "name": "Train Simulator Classic",
+        "store_url_path": "app/24010/Train_Simulator_Classic",
+        "store_url_slug": "Train_Simulator_Classic",
+        "appid": 24010,
+        "type": 0,
+        "is_free": true,
+        "categories": {
+          "supported_player_categoryids": [
+            2
+          ],
+          "feature_categoryids": [
+            22,
+            29,
+            30,
+            35,
+            23,
+            25,
+            62
+          ],
+          "controller_categoryids": [
+            28
+          ]
+        },
+        "basic_info": {
+          "short_description": "Le loisir ferroviaire par excellence depuis plus de 15 ans ! Des locomotives à vapeur historiques aux trains de marchandises lourds et à grande vitesse modernes, avec des itinéraires dans le monde entier, Train Simulator Classic est la simulation faite par les fans pour les fans.",
+          "publishers": [
+            {
+              "name": "Dovetail Games - Trains",
+              "creator_clan_account_id": 44272646
+            },
+            {
+              "name": "Dovetail Games",
+              "creator_clan_account_id": 32976291
+            }
+          ],
+          "developers": [
+            {
+              "name": "Dovetail Games",
+              "creator_clan_account_id": 32976291
+            }
+          ],
+          "franchises": [
+            {
+              "name": "Train Simulator Classic"
+            }
+          ],
+          "featured_creator_home_clan_account_ids": [
+            44272646
+          ],
+          "first_franchise_clan_account_id": 32976291,
+          "featured_creator_home_sort": 1
+        },
+        "assets": {
+          "asset_url_format": "steam/apps/24010/${FILENAME}?t=1797530043",
+          "main_capsule": "d1abdbe9ac1cb7a6febc01c3b5eb5f36de9a0e53/capsule_616x353.jpg",
+          "main_capsule_2x": "d1abdbe9ac1cb7a6febc01c3b5eb5f36de9a0e53/capsule_616x353_2x.jpg",
+          "small_capsule": "8f8ee9925d0a635d72961567338768ab41aa0896/capsule_231x87.jpg",
+          "small_capsule_2x": "8f8ee9925d0a635d72961567338768ab41aa0896/capsule_231x87_2x.jpg",
+          "header": "1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg",
+          "header_2x": "1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header_2x.jpg",
+          "page_background": "7015435a95f4e2c40099b2d794702221d7556a97/page_bg_v6.jpg",
+          "hero_capsule": "b1854914ddd809a3fe3b58d34619f281d45daaa7/hero_capsule.jpg",
+          "hero_capsule_2x": "b1854914ddd809a3fe3b58d34619f281d45daaa7/hero_capsule_2x.jpg",
+          "library_capsule": "42d171a0e9c4c3aaeb7af8fe85045368f671c5ea/library_capsule.jpg",
+          "library_capsule_2x": "42d171a0e9c4c3aaeb7af8fe85045368f671c5ea/library_capsule_2x.jpg",
+          "library_hero": "29719301be493cf4f9d084a71734572b5c6c7958/library_hero.jpg",
+          "library_hero_2x": "29719301be493cf4f9d084a71734572b5c6c7958/library_hero_2x.jpg",
+          "community_icon": "90b406bf8dc2e7d52090580248dd6353146b04ce",
+          "page_background_path": "app/24010?t=1797530043",
+          "raw_page_background": "7015435a95f4e2c40099b2d794702221d7556a97/page_bg_raw.jpg",
+          "last_modified": 1797530043
+        },
+        "release": {
+          "steam_release_date": 1442505600,
+          "original_release_date": 1247382000
+        },
+        "best_purchase_option": {
+          "packageid": 1300437,
+          "purchase_option_name": "Train Simulator Classic",
+          "final_price_in_cents": "599",
+          "original_price_in_cents": "2999",
+          "formatted_final_price": "5,99€",
+          "formatted_original_price": "29,99€",
+          "discount_pct": 80,
+          "active_discounts": [
+            {
+              "discount_amount": "2400",
+              "discount_description": "#discount_desc_preset_special",
+              "discount_end_date": 1799085600
+            }
+          ],
+          "user_can_purchase_as_gift": true,
+          "hide_discount_pct_for_compliance": false,
+          "included_game_count": 1,
+          "lowest_recent_price_in_cents": "599",
+          "must_purchase_as_set": false,
+          "package_group": "default",
+          "price_cannot_be_displayed_as_discount": false,
+          "formatted_lowest_recent_price": "5,99€"
+        },
+        "is_free_temporarily": true
+      },
+      {
+        "item_type": 0,
+        "id": 4680240,
+        "success": 1,
+        "visible": true,
+        "name": "Train Sim World® 7: Metrolink Holiday Train Pack",
+        "store_url_path": "app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack",
+        "store_url_slug": "Train_Sim_World_7_Metrolink_Holiday_Train_Pack",
+        "appid": 4680240,
+        "type": 4,
+        "is_free": true,
+        "related_items": {
+          "parent_appid": 4678800
+        },
+        "categories": {
+          "supported_player_categoryids": [
+            2
+          ],
+          "feature_categoryids": [
+            22,
+            62
+          ]
+        },
+        "basic_info": {
+          "short_description": "Illuminez LA et faites plaisir aux passagers pendant les fêtes avec des services et des scénarios supplémentaires sur la San Bernardino Line dans Train Sim World®. Montez à bord de la F125 de Metrolink, toute ornée de lumières festives pour apporter l'esprit des fêtes en Californie.",
+          "publishers": [
+            {
+              "name": "Dovetail Games - TSW",
+              "creator_clan_account_id": 32976291
+            }
+          ],
+          "developers": [
+            {
+              "name": "Dovetail Games"
+            }
+          ],
+          "franchises": [
+            {
+              "name": "Train Sim World"
+            }
+          ],
+          "featured_creator_home_clan_account_ids": [
+            32976291
+          ]
+        },
+        "assets": {
+          "asset_url_format": "steam/apps/4680240/${FILENAME}?t=1797532564",
+          "main_capsule": "8e0c4dc03593e2f82e058c43b8bbce17f00b7aea/capsule_616x353.jpg",
+          "main_capsule_2x": "8e0c4dc03593e2f82e058c43b8bbce17f00b7aea/capsule_616x353_2x.jpg",
+          "small_capsule": "d6c59494bea4abd45524321592fa57d750568a9f/capsule_231x87.jpg",
+          "small_capsule_2x": "d6c59494bea4abd45524321592fa57d750568a9f/capsule_231x87_2x.jpg",
+          "header": "e932b5f635618128a67cc28aeb85d054eadf0ed4/header.jpg",
+          "header_2x": "e932b5f635618128a67cc28aeb85d054eadf0ed4/header_2x.jpg",
+          "page_background": "0d47164ffa474bb3e923e50c4a1ca106c3e65439/page_bg_v6.jpg",
+          "hero_capsule": "407c4c8e67c78b79c6c93ff240e973569e636c7a/hero_capsule.jpg",
+          "hero_capsule_2x": "407c4c8e67c78b79c6c93ff240e973569e636c7a/hero_capsule_2x.jpg",
+          "library_capsule": "174e5ebd12f9c688a803ffd9caa98358a70b4aa9/library_capsule.jpg",
+          "library_capsule_2x": "174e5ebd12f9c688a803ffd9caa98358a70b4aa9/library_capsule_2x.jpg",
+          "page_background_path": "app/4680240?t=1797532564",
+          "raw_page_background": "0d47164ffa474bb3e923e50c4a1ca106c3e65439/page_bg_raw.jpg",
+          "last_modified": 1797532564
+        },
+        "release": {
+          "steam_release_date": 1787679411
+        },
+        "best_purchase_option": {
+          "packageid": 1946142,
+          "purchase_option_name": "Train Sim World® 7: Metrolink Holiday Train Pack Limited Free Promotional Package - Dec 2026",
+          "final_price_in_cents": "0",
+          "original_price_in_cents": "599",
+          "formatted_final_price": "0,00€",
+          "formatted_original_price": "5,99€",
+          "discount_pct": 100,
+          "is_free_to_keep": true,
+          "user_can_purchase_as_gift": false,
+          "hide_discount_pct_for_compliance": true,
+          "included_game_count": 0,
+          "lowest_recent_price_in_cents": "299",
+          "free_to_keep_ends": 1799085600,
+          "must_purchase_as_set": false,
+          "package_group": "default",
+          "free_to_keep_base_package": 1629116,
+          "price_cannot_be_displayed_as_discount": false,
+          "formatted_lowest_recent_price": "2,99€"
+        },
+        "is_free_temporarily": true
+      }
+    ]
+  }
+}
