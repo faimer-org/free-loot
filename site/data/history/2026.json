@@ -363,6 +363,41 @@
         ],
         "video": null
       }
+    },
+    {
+      "id": "steam-5162870-now_free-2026-11-17",
+      "store": "steam",
+      "storeId": "5162870",
+      "type": "now_free",
+      "title": "Kibo to Yume",
+      "isDlc": false,
+      "baseGame": null,
+      "originalPrice": null,
+      "currency": null,
+      "discount": null,
+      "startDate": null,
+      "endDate": "2026-11-30T16:45:29.967Z",
+      "url": "https://store.steampowered.com/app/5162870/",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5162870/77fea32c98655df02831e883c991222cac78fc0d/library_capsule.jpg?t=1794934808",
+      "details": {
+        "tags": [
+          "Aventure",
+          "RPG",
+          "RPG en groupe",
+          "Tactique au tour par tour",
+          "2D"
+        ],
+        "description": "Thrown into another timeline with no way home, Hikaru must survive a bizarre world where one wrong decision can end his journey. A fast-paced turn-based RPG mixing an emotional story, absurd humor and a soundtrack built to steal the show.",
+        "screenshots": [
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5162870/dc55f7088d4dbcc60fbd247c04a930b92f796520/ss_dc55f7088d4dbcc60fbd247c04a930b92f796520.600x338.jpg?t=1794934808",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5162870/23dbee1c56c69e19e5bb036e5a1b8bc5e0028d50/ss_23dbee1c56c69e19e5bb036e5a1b8bc5e0028d50.600x338.jpg?t=1794934808",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5162870/be26bbf6796e25bbfef7cd3e88a17c3857e4c020/ss_be26bbf6796e25bbfef7cd3e88a17c3857e4c020.600x338.jpg?t=1794934808",
+          "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5162870/a8c3f74a46983668b664d7a62508ad735d2ef342/ss_a8c3f74a46983668b664d7a62508ad735d2ef342.600x338.jpg?t=1794934808"
+        ],
+        "video": "https://video.fastly.steamstatic.com/store_trailers/5162870/2062537242/6f0974e9c0eac162947df0dbf9e2d90b61615bf2/1789498041/microtrailer.mp4"
+      },
+      "firstSeen": "2026-11-17T19:16:35.564Z",
+      "lastSeen": "2026-11-30T06:45:30.192Z"
     }
   ]
 }
